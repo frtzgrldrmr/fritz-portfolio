@@ -13,14 +13,11 @@
     ],
     "web": {
       "bundler": "metro",
-      "output": "static",
+      "output": "single",
       "favicon": "./assets/favicon.png"
     },
     "android": {
       "package": "com.yourname.portfolio"
-    },
-    "plugins": [
-      "expo-router"
-    ]
+    }
   }
 }

@@ -597,7 +597,7 @@ export default function App() {
                 <Text style={styles.heroAccent}>Fritz Gerald Romero</Text>
                 {'.'}
               </Text>
-              <Text style={styles.heroSubtitle}>I'm a full stack web developer.</Text>
+              <Text style={styles.heroSubtitle}>I'm a full stack developer.</Text>
               <Pressable
                 onPress={() => openSection('about')}
                 style={({ pressed }) => [styles.heroButton, pressed && styles.heroButtonPressed]}
